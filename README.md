@@ -6,7 +6,7 @@ This project examines the toxicity scores of manosphere forums and subreddits be
 
 The research questions for this project:
 
-- How do major real-world events affect mean toxicity scores in manosphere communities?
+- How do major real-world events change mean toxicity scores in manosphere communities? 
 - How do mean toxicity scores differ between similar ideologies on Reddit and forums during the events?
 
 # Data
@@ -33,4 +33,4 @@ License: Creative Commons Attribution 4.0 International
 
 # Analysis
 
-The [csv_creations notebook](csv_creations.ipynb) contains the code to create the CSV files used for analysis, though the forums CSV files are located in the [data folder](data). The folder does not include the Reddit file because it is too large to upload to GitHub. The code to create the Reddit CSV is also found in the csv_creations notebook. 
+The analysis for this project was done in [A7 notebook](A7.ipynb). The [csv_creations notebook](csv_creations.ipynb) contains the code to create the CSV files used for analysis, though the forums CSV files are located in the [data folder](data). The folder does not include the Reddit file because it is too large to upload to GitHub. The code to create the Reddit CSV is also found in the csv_creations notebook. 
