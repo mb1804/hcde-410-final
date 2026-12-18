@@ -7,7 +7,7 @@ This project examines the toxicity scores of manosphere forums and subreddits be
 The research questions for this project:
 
 - How do major real-world events change mean toxicity scores in manosphere communities? 
-- How do mean toxicity scores differ between similar ideologies on Reddit and forums during the events?
+- How do mean toxicity scores differ between forums and their subreddit counterparts surrounding the events?
 
 # Data
 
